@@ -9,7 +9,7 @@ public class BankAccountSystem {
     private static SimpleDateFormat sdf = new SimpleDateFormat("dd.MM.yyyy");
     private static Map<String, BankAccount> accounts = new HashMap<>(); // Хранилище всех счетов для поиска
     private static final String menu[] = new String[]{"\nГЛАВНОЕ МЕНЮ", "1. Открыть счет", "2. Положить деньги",
-            "3.Снять деньги ", "4. Показать баланс", "5. Показать историю транзакций", "6. Поиск транзакций",
+            "3. Снять деньги ", "4. Показать баланс", "5. Показать историю транзакций", "6. Поиск транзакций",
             "7. Информация о счете", "8. Поиск счета по реквизитам", "9. Реквизиты счета", "0. Выход"};
 
     public static void main(String[] args) {
@@ -207,7 +207,7 @@ public class BankAccountSystem {
     }
 
     private static void searchAccount() {
-        System.out.println("\n ПОИСК СЧЕТА ");
+        System.out.println("\n Поиск счета ");
         System.out.println("1. По номеру счета");
         System.out.println("2. По ИНН владельца");
         System.out.println("3. По БИК банка");
